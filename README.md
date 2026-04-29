@@ -41,23 +41,23 @@ cc-switch deepseek
 
 ```bash
 # List all available providers
-python3 cc-switch.py list
+cc-switch list
 
 # Show the currently active provider
-python3 cc-switch.py current
+cc-switch current
 
 # Switch to a provider
-python3 cc-switch.py deepseek
-python3 cc-switch.py glm
+cc-switch deepseek
+cc-switch glm
 
 # Save the active config as a new provider
-python3 cc-switch.py save myprovider
+cc-switch save myprovider
 
 # Delete a provider config
-python3 cc-switch.py delete myprovider
+cc-switch delete myprovider
 
 # Show help
-python3 cc-switch.py --help
+cc-switch --help
 ```
 
 ## How it works
