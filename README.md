@@ -23,6 +23,20 @@ Example config (`~/.claude/settings.json.deepseek`):
 }
 ```
 
+## Quick Setup
+
+```bash
+# Create a symlink so you can use cc-switch anywhere
+ln -s "$(pwd)/cc-switch.py" /usr/local/bin/cc-switch
+```
+
+After that, you can run `cc-switch` directly:
+
+```bash
+cc-switch list
+cc-switch deepseek
+```
+
 ## Usage
 
 ```bash
